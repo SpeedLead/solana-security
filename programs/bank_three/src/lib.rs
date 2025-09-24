@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 use anchor_lang::system_program::{transfer, Transfer};
 
-declare_id!("H2vvatVxBg1LufZqsXBuc4BHgK5TKLmrGY7rSEK2dD2L");
+declare_id!("B9xnHaWQJW6G4VUS7Ma9ggSJSa7yx9wWwngzRRdE23Xx");
 
 #[program]
 pub mod bank_three {
@@ -81,6 +81,7 @@ pub struct Deposit<'info> {
 pub struct Withdraw<'info> {
     #[account(mut)]
     pub authority: Signer<'info>,
+    /// CHECK:
     pub bank: AccountInfo<'info>,
     #[account(
         mut,

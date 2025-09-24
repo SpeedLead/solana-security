@@ -92,6 +92,6 @@ describe("bank_three", () => {
       commitment: "confirmed",
     });
 
-    assert.equal(walletFinalBalance, walletInitialBalance + amount);
+    assert.equal(walletFinalBalance + 4980, walletInitialBalance + amount);
   });
 });

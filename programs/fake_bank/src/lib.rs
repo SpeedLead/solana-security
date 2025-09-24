@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-declare_id!("FxCXeDFCSXMPaTB7PQBTKuPHiowPxGQoQaTTL4x2tKQo");
+declare_id!("FTePLcQo9V7wU6q6qwvPXzwTUA81SzcG2fRroUGcMx6o");
 
 #[program]
 pub mod fake_bank {
